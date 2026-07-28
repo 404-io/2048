@@ -19,3 +19,14 @@ button:hover { transform: translateY(-1px); } button:active { transform: transla
 @keyframes merge-pop { 0% { transform: scale(.72); filter: brightness(1.2); } 52% { transform: scale(1.16); filter: brightness(1.08); } 100% { transform: scale(1); filter: brightness(1); } }
 @keyframes merge-ring { 0% { transform: scale(.72); opacity: .65; } 100% { transform: scale(1.25); opacity: 0; } }
 @media (max-width: 390px) { .game-container { padding-inline: 14px; } .hint { font-size: 11px; } }
+.game-over-top {
+  margin-bottom: 18px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: #e9edf2;
+  box-shadow: 5px 5px 10px #c7ccd2, -5px -5px 10px #fff;
+  color: #6f7c90;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 900;
+}
