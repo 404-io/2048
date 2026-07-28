@@ -55,24 +55,31 @@ function App() {
   };
 
   return (
-    <main className="game-container">
-      <header className="game-header">
-        <h1>2048</h1>
-        <div className="score-box" aria-label={`スコア ${score}`}>
-          <div className="score-label">SCORE</div>
-          <div>{score}</div>
-        </div>
-      </header>
-      <div className="board-wrapper">
-        <Board board={board} mergedCells={mergedCells} mergeToken={mergeToken} />
-        {gameOver && <div className="game-over"><p>ゲームオーバー</p></div>}
+  <main className="game-container">
+    {gameOver && (
+      <div className="game-over-top">
+        ゲームオーバー
       </div>
-      <div className="controls">
-        <span className="hint">矢印キーで動かす</span>
-        <button onClick={handleRestart}>リスタート</button>
+    )}
+
+    <header className="game-header">
+      <h1>2048</h1>
+      <div className="score-box" aria-label={`スコア ${score}`}>
+        <div className="score-label">SCORE</div>
+        <div>{score}</div>
       </div>
-    </main>
-  );
+    </header>
+
+    <div className="board-wrapper">
+      <Board board={board} mergedCells={mergedCells} mergeToken={mergeToken} />
+    </div>
+
+    <div className="controls">
+      <span className="hint">矢印キーで動かす</span>
+      <button onClick={handleRestart}>リスタート</button>
+    </div>
+  </main>
+);
 }
 
 export default App;
