@@ -14,19 +14,8 @@ h1 { margin: 0; color: #687386; font-size: clamp(42px, 11vw, 60px); font-weight:
 .hint { color: #9da7b6; font-size: 13px; font-weight: 700; }
 button { border: 0; border-radius: 14px; padding: 12px 17px; background: #e9edf2; box-shadow: 5px 5px 10px #c7ccd2, -5px -5px 10px #fff; color: #718096; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; transition: transform 150ms ease, box-shadow 150ms ease; }
 button:hover { transform: translateY(-1px); } button:active { transform: translateY(1px); box-shadow: inset 3px 3px 7px #c7ccd2, inset -3px -3px 7px #fff; } button:focus-visible { outline: 3px solid #9bbcff; outline-offset: 4px; }
-.game-over { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; border-radius: 28px; background: rgba(233, 237, 242, .78); backdrop-filter: blur(3px); }
+.game-over { position: absolute; z-index: 2; inset: 0; display: flex; align-items: center; justify-content: center; border-radius: 28px; background: rgba(233, 237, 242, .78); backdrop-filter: blur(3px); }
 .game-over p { padding: 22px 28px; border-radius: 20px; background: #e9edf2; box-shadow: 7px 7px 14px #c8cdd3, -7px -7px 14px #fff; color: #6f7c90; font-size: 23px; font-weight: 900; }
 @keyframes merge-pop { 0% { transform: scale(.72); filter: brightness(1.2); } 52% { transform: scale(1.16); filter: brightness(1.08); } 100% { transform: scale(1); filter: brightness(1); } }
 @keyframes merge-ring { 0% { transform: scale(.72); opacity: .65; } 100% { transform: scale(1.25); opacity: 0; } }
 @media (max-width: 390px) { .game-container { padding-inline: 14px; } .hint { font-size: 11px; } }
-.game-over-top {
-  margin-bottom: 18px;
-  padding: 14px 18px;
-  border-radius: 14px;
-  background: #e9edf2;
-  box-shadow: 5px 5px 10px #c7ccd2, -5px -5px 10px #fff;
-  color: #6f7c90;
-  text-align: center;
-  font-size: 22px;
-  font-weight: 900;
-}

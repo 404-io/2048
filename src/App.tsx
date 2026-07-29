@@ -56,12 +56,6 @@ function App() {
 
   return (
   <main className="game-container">
-    {gameOver && (
-      <div className="game-over-top">
-        ゲームオーバー
-      </div>
-    )}
-
     <header className="game-header">
       <h1>2048</h1>
       <div className="score-box" aria-label={`スコア ${score}`}>
@@ -72,6 +66,7 @@ function App() {
 
     <div className="board-wrapper">
       <Board board={board} mergedCells={mergedCells} mergeToken={mergeToken} />
+      {gameOver && <div className="game-over"><p>ゲームオーバー</p></div>}
     </div>
 
     <div className="controls">
